@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0A0A0A"/>
+  <rect x="4" y="4" width="504" height="504" rx="108" stroke="#10B981" stroke-width="4" stroke-opacity="0.3"/>
+  <path d="M116 214L256 122L396 214V384C396 392.837 388.837 400 380 400H132C123.163 400 116 392.837 116 384V214Z" fill="#171717" stroke="#10B981" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M96 214L256 108L416 214" stroke="#10B981" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="196" y="256" width="120" height="144" rx="10" fill="#0A0A0A" stroke="#10B981" stroke-width="10"/>
+  <circle cx="256" cy="310" r="38" fill="#10B981" fill-opacity="0.2"/>
+  <text x="256" y="326" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="900" fill="#10B981" text-anchor="middle">₹</text>
+  <circle cx="384" cy="140" r="32" fill="#EAB308"/>
+  <text x="384" y="152" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="900" fill="#000000" text-anchor="middle">✓</text>
+</svg>

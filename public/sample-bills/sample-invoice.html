@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sample Kirana Wholesale Bill — Print or scan</title>
+    <style>
+      @page { size: A5; margin: 12mm; }
+      body {
+        font-family: "Courier New", Courier, monospace;
+        color: #000;
+        background: #fff;
+        max-width: 620px;
+        margin: 24px auto;
+        padding: 24px;
+        border: 2px solid #000;
+      }
+      h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: 1px; }
+      p { margin: 4px 0; font-size: 15px; }
+      table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+      th, td { border: 1px solid #000; padding: 8px; font-size: 15px; text-align: left; }
+      th { background: #eee; }
+      .total { font-size: 18px; font-weight: bold; margin-top: 12px; }
+      .hint { margin-top: 20px; font-size: 12px; border-top: 1px dashed #000; padding-top: 10px; }
+      @media print { .hint { display: none; } }
+    </style>
+  </head>
+  <body>
+    <h1>HINDUSTAN FMCG AGENCIES</h1>
+    <p>Supplier: Hindustan FMCG Agencies</p>
+    <p>GSTIN: 27AAPFU0939F1ZV</p>
+    <p>Bill: PB-20261022-0099</p>
+    <p>Date: 2026-10-22</p>
+    <pre style="font-size:16px;line-height:1.7;border:1px solid #000;padding:12px;">
+Maggi 2-Minute 24 x 11.5 GST 12
+Tata Salt 12 x 22
+Tata Tea Gold 6 x 260 GST 5
+    </pre>
+    <p class="total">Subtotal 2760</p>
+    <p class="total">GST Amount 193.2</p>
+    <p class="total">Total 2953.2</p>
+    <p class="hint">
+      Print this page (Ctrl+P) or open it on your phone and scan with KiranaTrack → Purchases → Scan bill.
+      Lines use: Product  qty x rate
+    </p>
+  </body>
+</html>
